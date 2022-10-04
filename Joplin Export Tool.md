@@ -10,6 +10,6 @@
 # Tests
 
 Links:
-- [Logitech MX Master 3 Mouse](Logitech MX Master 3 Mouse)
-- [Logitech K380 Bluetooth Keyboard](Logitech K380 Bluetooth Keyboard)
+- [Logitech MX Master 3 Mouse](logitech-mx-master-3-mouse)
+- [Logitech K380 Bluetooth Keyboard](logitech-k380-bluetooth-keyboard)
 

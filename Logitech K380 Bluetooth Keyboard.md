@@ -5,4 +5,4 @@ Logitech K380 Bluetooth Keyboard
 3. 但稍稍有點重
 
 * * *
-[Papeaso Video Capture Card](Papeaso Video Capture Card) [Logitech MX Master 3 Mouse](Logitech MX Master 3 Mouse)
+[Papeaso Video Capture Card](papeaso-video-capture-card) [Logitech MX Master 3 Mouse](logitech-mx-master-3-mouse)
