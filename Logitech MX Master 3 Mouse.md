@@ -8,6 +8,7 @@ User Guide: https://www.logitech.com/en-hk/promo/mxsetup.html
 - 必須安裝Logi Options+才可以解決問題
 - 在KVM切換時，這問題必定會出現，要等幾秒才會回復正常，大概是Logi Options+處理慢了
 - 橫軸的手感沒垂直的好
+- Gesture按鈕超難按
 
 在沒裝Logi Options+的情況下使用
 
