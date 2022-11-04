@@ -391,7 +391,7 @@ Highlight (blue) - 12 Develop Ideas > Page 146
 
 以在職培訓的角度考慮，如果我們要求學生有跳躍式的思維，通常只會帶來更大的混亂，但如果要求他們在指定條件來作答的話，他們總有辦法達成。
 
-Ref: [The Design of Design](undefined) - Constraints Are Friends
+Ref: [The Design of Design](the-design-of-design) - Constraints Are Friends
 
 Highlight (pink) - 12 Develop Ideas > Page 147
 

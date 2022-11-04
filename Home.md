@@ -1,18 +1,27 @@
-# Features
-- Partial Export
-- Export to Github Wiki / Static Site Generator
 
-# Todo
-- [x] Export to Github Wiki
-- [ ] Export to Static Site Generator
-- [ ] Export Graphics
-- [ ] Test Chinese Title
 
-# Tests
+# Rules
+- File Name === title
 
-Links:
-- [Logitech MX Master 3 Mouse](logitech-mx-master-3-mouse)
-- [Logitech K380 Bluetooth Keyboard](logitech-k380-bluetooth-keyboard)
+# TODO
+- [ ] Title with special char
+- [ ] Resource file
+- [ ] Transclusion
 
-Chinese Links
+## Future
+
+# Mardkown Test
+
+## Format
+- [ ] TODO
+
+```mermaid
+graph LR
+A --> B
+```
+
+## Links
+- [The Design of Design](the-design-of-design)
+
+Asian Language Title
 - [盲目清零，徒勞無功](盲目清零，徒勞無功)
