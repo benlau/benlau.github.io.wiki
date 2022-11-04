@@ -9,3 +9,11 @@ Made in China
 
 Amazon Link: https://www.amazon.com/dp/B091NX27S8?ref=ppx_yo2ov_dt_b_product_details&th=1
 
+* * *
+
+Need an more advanced USB capture card?
+
+[Best Budget Capture Card! - EVGA XR1 Lite Review - YouTube](https://www.youtube.com/watch?v=Vnh7LniysKE)
+- UVC, Driverless
+
+
