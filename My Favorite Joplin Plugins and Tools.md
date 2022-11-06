@@ -4,7 +4,7 @@
 
 Project Site: [Joplin DDDot Project](joplin-dddot-plugin-project)
 
-![1872304998e44d2b846873dde609.png](:/2a72caf55916405d8967d709cc7e1ad7)
+[[res/2a72caf55916405d8967d709cc7e1ad7/1872304998e44d2cdb846873dd87e609.png]]
 
 * * *
 # MemoInjo
@@ -70,7 +70,7 @@ notebook: this
 # Kifier
 > A Chrome extension that could copy browser link in markdown format.
 
-![Screenshot 2022-10-11 at 1.41.13 AM.png](:/ab33ab40f0dd488dbe5dcc67c790b5f6)
+[[res/ab33ab40f0dd488dbe5dcc67c790b5f6/Screenshot%202022-10-11%20at%201.41.13%20AM.png]]
 
 [Kifier - Chrome Web Store](https://chrome.google.com/webstore/detail/kifier/gdndkimfjdalgmebefpdhphbaieihjgn)
 

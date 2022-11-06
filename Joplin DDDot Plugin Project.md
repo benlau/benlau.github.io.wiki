@@ -19,4 +19,4 @@ Scratchpad
 # Resources
 - [Development Plan](https://github.com/benlau/joplin-plugin-dddot/projects/1)
 
-![1872304998e44d2b846873dde609.png](:/2a72caf55916405d8967d709cc7e1ad7)
+[[res/2a72caf55916405d8967d709cc7e1ad7/1872304998e44d2cdb846873dd87e609.png]]
