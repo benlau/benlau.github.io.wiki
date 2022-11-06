@@ -84,5 +84,5 @@ notebook: this
 [4 Days Planner](4-days-planner)
 - 4 Days Planner Markdown Template
 
-[4 Weeks Planner](:/c22dab83bf374112ac717c9bb1f37705)
+4 Weeks Planner
 - 4 Weeks Planner Markdown Template

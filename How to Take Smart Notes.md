@@ -309,6 +309,8 @@ satisfying, repeatable experiences with sports.
 
 THE SIX STEPS TO SUCCESSFUL WRITING
 
+# Ch 12 Develop Ideas
+
 Highlight (blue) - 12 Develop Ideas > Page 128
 
 Develop Topics
@@ -422,7 +424,7 @@ Highlight (blue) - 13 Share Your Insight > Page 156
 
 > The brain more easily remembers information that it encountered recently, which has emotions attached to it and is lively, concrete or specific. Ideally, it rhymes as well (cf. Schacter, 2001; Schacter, Chiao and Mitchell, 2003).
 
-Bottom-up比Top-down好的其中一個原因是，Bottom-up的筆記來自於實務，比較容易投放感情，而非純粹理性的Top-down架構。/ab11a
+Bottom-up比Top-down好的其中一個原因是，Bottom-up的筆記通常來自於實務，比較容易投放感情，而非純粹理性的Top-down架構。/ab11a
 
 
 
@@ -436,7 +438,7 @@ Every time we make a permanent note, we
 
 Note - 13 Share Your Insight > Page 158
 
-When did it mebtion permanent note
+When did it mention permanent note
 
 Highlight (blue) - 13 Share Your Insight > Page 159
 
@@ -486,7 +488,9 @@ one person could be so productive was that he never forced himself to do anythin
 
 Highlight (blue) - 13 Share Your Insight > Page 165
 
-Becoming an Expert by Giving up Planning
+> Becoming an Expert by Giving up Planning
+
+HA... HA...
 
 Highlight (blue) - 13 Share Your Insight > Page 165
 
@@ -502,11 +506,11 @@ The other lesson is not that we can’t learn from our experiences, but that we 
 
 Highlight (blue) - 13 Share Your Insight > Page 167
 
-Disassembling the big challenge of “writing a paper” into small, manageable tasks helps to set realistic goals that can be checked on a regular basis.
+> Disassembling the big challenge of “writing a paper” into small, manageable tasks helps to set realistic goals that can be checked on a regular basis.
 
 Highlight (blue) - 13 Share Your Insight > Page 168
 
-our brains tend to stay occupied with a task until it is accomplished (or written down).
+> our brains tend to stay occupied with a task until it is accomplished (or written down).
 
 Highlight (blue) - 13 Share Your Insight > Page 169
 

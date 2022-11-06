@@ -18,4 +18,4 @@ User Guide: https://www.logitech.com/en-hk/promo/mxsetup.html
 [ Fast Scrolling Fix for Logitech MX Master 3  - YouTube](https://www.youtube.com/watch?v=RJQxJbD_Zf0)
 
 * * *
-[Click and Touch 2](:/63e360aeb99440de8848cfac11b261fd)
+Click and Touch 2

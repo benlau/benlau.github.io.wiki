@@ -2,7 +2,7 @@ I am a conceptor, maker, and full-stack developer who keeps building open-source
 
 
 
-This site is my [digital garden](:/cd84e5a291604866b971635cdefaa121), a place to share and grow idea. You may find my working projects and evergreen notes here. The content come from my notes in Joplin. I write a [Joplin Web Export Tool](undefined) to convert to Hugo (Static Site Generator). I hope you will find some interesting stuff here.
+This site is my digital garden, a place to share and grow idea. You may find my working projects and evergreen notes here. The content come from my notes in Joplin. I write a [Joplin Web Export Tool](joplin-website-export-tool) to convert to Hugo (Static Site Generator). I hope you will find some interesting stuff here.
 
 
 
