@@ -26,6 +26,9 @@ A --> B
 ## Links
 - [The Design of Design](the-design-of-design)
 
+- [More is less](more-is-less)
+	- Markdown with folder
+
 Asian Language Title
 - [盲目清零，徒勞無功](盲目清零，徒勞無功)
 
