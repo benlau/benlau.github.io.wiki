@@ -7,6 +7,15 @@ abc=123
 abc=123
 ```
 
+```javascript test
+abc=123
+```
+
+```javascript
+abc=123
+```
+
+
 # Joplin Garden Worker Demonstration project
 
 ## Rules
