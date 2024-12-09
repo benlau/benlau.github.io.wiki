@@ -3,6 +3,10 @@
 abc=123
 ```
 
+```bash
+abc=123
+```
+
 # Joplin Garden Worker Demonstration project
 
 ## Rules
